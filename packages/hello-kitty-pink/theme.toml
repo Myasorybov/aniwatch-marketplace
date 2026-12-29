@@ -1,0 +1,56 @@
+schema_version = 1
+id = "hello-kitty-pink"
+name = "Hello Kitty Pink"
+author = "AniWatch"
+version = "1.0.0"
+description = "Светлая пастельно-розовая тема с обоями и мягким стеклом"
+tags = ["тема", "светлая", "фон", "розовая"]
+icon = "cat"
+icon_color = "#e94d8c"
+official = true
+min_app_version = "0.5.0"
+base = "light"
+
+[palette]
+canvas = "#fdd3e3"
+surface = "#fff5f9d8"
+surface_alt = "#fde3ede8"
+raised = "#fff8fbe8"
+ink = "#3a1628"
+ink_secondary = "#6e3450"
+muted = "#8a506c"
+border = "#e9a5c280"
+divider = "#e9a5c24d"
+accent = "#e94d8c"
+accent_ink = "#9e1c54"
+glass_top = "#fff4f888"
+glass_bottom = "#ffd3e466"
+glass_specular = "#ffffffcc"
+
+[glass]
+glass_tint = 0.42
+adaptive = true
+
+[glass.regular]
+blur = 9.0
+refraction = 18.0
+dispersion = 0.14
+tint = "#ffdce855"
+
+[glass.thick]
+blur = 14.0
+saturation = 1.45
+tint = "#fff0f666"
+
+[glass.clear]
+tint = "#ffe4ee38"
+
+[geometry]
+radius = 16.0
+radius_lg = 22.0
+
+[background]
+file = "background.jpg"
+fit = "cover"
+opacity = 0.96
+overlay = "#ffe6f028"

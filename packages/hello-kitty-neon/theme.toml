@@ -1,0 +1,56 @@
+schema_version = 1
+id = "hello-kitty-neon"
+name = "Hello Kitty Neon"
+author = "AniWatch"
+version = "1.0.0"
+description = "Тёмная неоновая тема с яркими малиновыми акцентами и фоном"
+tags = ["тема", "тёмная", "неон", "фон"]
+icon = "heart"
+icon_color = "#ff4d9a"
+official = true
+min_app_version = "0.5.0"
+base = "dark"
+
+[palette]
+canvas = "#0e080c"
+surface = "#1d1019c4"
+surface_alt = "#2f1a28dc"
+raised = "#261420dc"
+ink = "#fff0f6"
+ink_secondary = "#e6bfd0"
+muted = "#b9869b"
+border = "#ff6bae40"
+divider = "#ff6bae24"
+accent = "#ff4d9a"
+accent_ink = "#ff9bc6"
+glass_top = "#3a142a66"
+glass_bottom = "#1a0a1455"
+glass_specular = "#ffc2df80"
+
+[glass]
+glass_tint = 0.46
+adaptive = true
+
+[glass.regular]
+blur = 10.0
+refraction = 20.0
+dispersion = 0.18
+tint = "#2b0d2055"
+
+[glass.thick]
+blur = 16.0
+saturation = 1.65
+tint = "#1f0b1866"
+
+[glass.clear]
+tint = "#ff4d9a22"
+
+[geometry]
+radius = 16.0
+radius_lg = 22.0
+
+[background]
+file = "background.jpg"
+fit = "cover"
+opacity = 0.94
+overlay = "#0b040948"

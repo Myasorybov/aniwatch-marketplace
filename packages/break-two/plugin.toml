@@ -1,0 +1,12 @@
+schema_version = 1
+id = "break-two"
+name = "Перерыв после двух серий"
+author = "AniWatch"
+version = "1.0.0"
+description = "Останавливает автопереход после двух серий подряд для короткого отдыха"
+tags = ["плеер", "утилита", "автопереход"]
+icon = "coffee"
+icon_color = "#06b6d4"
+official = true
+min_app_version = "0.5.0"
+api_version = 1

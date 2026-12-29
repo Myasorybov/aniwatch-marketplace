@@ -1,0 +1,31 @@
+schema_version = 1
+id = "catppuccin-mocha"
+name = "Catppuccin Mocha"
+author = "AniWatch"
+version = "1.0.0"
+description = "Тёплая пастельная тёмная тема в палитре Catppuccin Mocha"
+tags = ["тема", "тёмная", "пастель"]
+icon = "coffee"
+icon_color = "#cba6f7"
+official = true
+min_app_version = "0.5.0"
+base = "dark"
+
+[palette]
+canvas = "#1e1e2e"
+surface = "#262638"
+surface_alt = "#313244"
+ink = "#cdd6f4"
+ink_secondary = "#bac2de"
+muted = "#9399b2"
+accent = "#cba6f7"
+accent_ink = "#f5c2e7"
+[glass]
+glass_tint = 0.38
+adaptive = true
+[glass.regular]
+blur = 8.0
+tint = "#2b274044"
+[geometry]
+radius = 14.0
+radius_lg = 20.0

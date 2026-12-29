@@ -1,0 +1,30 @@
+schema_version = 1
+id = "nhentai-source"
+name = "nhentai API v2 (18+)"
+author = "AniWatch"
+version = "1.1.0"
+kind = "manga-source"
+description = "Каталог додзинси и манги через официальный API v2 (Mihon, Kotatsu)"
+tags = ["манга", "18+", "додзинси", "api", "ru", "en"]
+icon = "book-open"
+icon_color = "#ed2553"
+official = true
+min_app_version = "0.5.0"
+api_version = 1
+
+[permissions]
+network_hosts = [
+    "nhentai.net",
+    "t1.nhentai.net",
+    "t2.nhentai.net",
+    "t3.nhentai.net",
+    "t4.nhentai.net",
+    "i1.nhentai.net",
+    "i2.nhentai.net",
+    "i3.nhentai.net",
+    "i4.nhentai.net",
+]
+api_host = "nhentai.net"
+api_path_prefix = "/api/v2"
+api_key_env = "NHENTAI_API_KEY"
+adult = true

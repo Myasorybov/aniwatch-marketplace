@@ -1,0 +1,20 @@
+schema_version = 1
+id = "mangadex-source"
+name = "MangaDex"
+author = "AniWatch"
+version = "1.0.0"
+kind = "manga-source"
+description = "Крупнейший многоязычный каталог манги с открытым API (Mihon, Kotatsu, Aidoku, Suwayomi)"
+tags = ["манга", "ru", "en", "api", "каталог"]
+icon = "book-open"
+icon_color = "#ff6740"
+official = true
+min_app_version = "0.5.0"
+api_version = 1
+
+[permissions]
+network_hosts = [
+    "api.mangadex.org",
+    "uploads.mangadex.org",
+]
+adult = false

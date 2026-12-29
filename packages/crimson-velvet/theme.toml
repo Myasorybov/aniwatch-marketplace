@@ -1,0 +1,24 @@
+schema_version = 1
+id = "crimson-velvet"
+name = "Crimson Velvet"
+author = "AniWatch"
+version = "1.0.0"
+description = "Глубокая AMOLED-тема с бархатным рубиновым стеклом"
+tags = ["тема", "amoled", "красная"]
+icon = "flame"
+icon_color = "#ef4444"
+official = true
+min_app_version = "0.5.0"
+base = "amoled"
+
+[palette]
+canvas = "#050203"
+surface = "#14080b"
+surface_alt = "#220d13"
+accent = "#ef4444"
+accent_ink = "#fca5a5"
+[glass.regular]
+blur = 8.5
+tint = "#2e0c1444"
+[glass.clear]
+tint = "#ef444424"

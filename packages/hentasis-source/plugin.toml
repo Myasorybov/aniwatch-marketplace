@@ -1,0 +1,24 @@
+schema_version = 1
+id = "hentasis-source"
+name = "Hentasis Archive (18+)"
+author = "AniWatch"
+version = "1.0.0"
+kind = "video-source"
+description = "Видеокаталог 18+ с русской озвучкой и зеркальным кэшем"
+tags = ["видео", "18+", "ru", "архив"]
+icon = "film"
+icon_color = "#c83e88"
+official = true
+min_app_version = "0.5.0"
+api_version = 1
+
+[permissions]
+network_hosts = [
+    "raw.githubusercontent.com",
+    "hentasis1.top",
+    "svt014.hentasis1.top",
+    "zapt.hentasis1.top",
+    "svt05.hentasis1.top",
+]
+base_url = "https://raw.githubusercontent.com/Myasorybov/data-archive/main/hentasis_all.json"
+adult = true

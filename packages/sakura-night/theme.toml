@@ -1,0 +1,34 @@
+schema_version = 1
+id = "sakura-night"
+name = "Sakura Night"
+author = "AniWatch"
+version = "1.0.0"
+description = "Тёмная стеклянная тема с мягкими розовыми акцентами сакуры"
+tags = ["тема", "тёмная", "сакура"]
+icon = "cherry"
+icon_color = "#ff6b9d"
+official = true
+min_app_version = "0.5.0"
+base = "dark"
+
+[palette]
+canvas = "#141019"
+surface = "#1d1726"
+accent = "#ff6b9d"
+accent_ink = "#ff9cbd"
+[glass]
+glass_tint = 0.42
+adaptive = true
+[glass.regular]
+blur = 6.5
+refraction = 19.0
+dispersion = 0.16
+tint = "#2a163340"
+[glass.thick]
+blur = 14.0
+saturation = 1.75
+[geometry]
+radius = 14.0
+radius_lg = 22.0
+[typography]
+font_size = 14.5

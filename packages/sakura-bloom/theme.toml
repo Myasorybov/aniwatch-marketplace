@@ -1,0 +1,56 @@
+schema_version = 1
+id = "sakura-bloom"
+name = "Sakura Bloom"
+author = "AniWatch"
+version = "1.0.0"
+description = "Светлая весенняя тема с цветением сакуры на фоне"
+tags = ["тема", "светлая", "фон", "сакура"]
+icon = "sun"
+icon_color = "#e05a8d"
+official = true
+min_app_version = "0.5.0"
+base = "light"
+
+[palette]
+canvas = "#f6d7e4"
+surface = "#fff6f9d8"
+surface_alt = "#f9e3ece6"
+raised = "#fff8fbe8"
+ink = "#321a2a"
+ink_secondary = "#633c53"
+muted = "#825a72"
+border = "#d9a2ba80"
+divider = "#d9a2ba4d"
+accent = "#e05a8d"
+accent_ink = "#9e2356"
+glass_top = "#fff6fa88"
+glass_bottom = "#f6d2e266"
+glass_specular = "#ffffffcc"
+
+[glass]
+glass_tint = 0.40
+adaptive = true
+
+[glass.regular]
+blur = 9.5
+refraction = 18.0
+dispersion = 0.14
+tint = "#fce4ee52"
+
+[glass.thick]
+blur = 15.0
+saturation = 1.45
+tint = "#fff2f768"
+
+[glass.clear]
+tint = "#f8dce836"
+
+[geometry]
+radius = 15.0
+radius_lg = 22.0
+
+[background]
+file = "background.jpg"
+fit = "cover"
+opacity = 0.92
+overlay = "#fff0f658"

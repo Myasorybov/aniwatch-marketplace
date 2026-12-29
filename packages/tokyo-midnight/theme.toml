@@ -1,0 +1,33 @@
+schema_version = 1
+id = "tokyo-midnight"
+name = "Tokyo Midnight"
+author = "AniWatch"
+version = "1.0.0"
+description = "Ночная индиго-тема в стиле неонового Токио с мягким фиолетовым стеклом"
+tags = ["тема", "тёмная", "неон", "токио"]
+icon = "moon"
+icon_color = "#8b5cf6"
+official = true
+min_app_version = "0.5.0"
+base = "dark"
+
+[palette]
+canvas = "#0d0f1a"
+surface = "#15192b"
+surface_alt = "#1e243d"
+accent = "#8b5cf6"
+accent_ink = "#c4b5fd"
+[glass]
+glass_tint = 0.44
+adaptive = true
+[glass.regular]
+blur = 9.0
+refraction = 18.0
+dispersion = 0.16
+tint = "#1c183848"
+[glass.thick]
+blur = 15.0
+saturation = 1.65
+[geometry]
+radius = 15.0
+radius_lg = 22.0

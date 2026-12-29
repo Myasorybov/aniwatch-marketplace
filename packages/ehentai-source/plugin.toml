@@ -1,0 +1,21 @@
+schema_version = 1
+id = "ehentai-source"
+name = "E-Hentai (18+)"
+author = "AniWatch"
+version = "1.0.0"
+kind = "manga-source"
+description = "Архив манги и додзинси E-Hentai (Mihon, Kotatsu, Aidoku, comic-looms)"
+tags = ["манга", "18+", "додзинси", "en", "jp", "ru"]
+icon = "compass"
+icon_color = "#d98a2b"
+official = true
+min_app_version = "0.5.0"
+api_version = 1
+
+[permissions]
+network_hosts = [
+    "e-hentai.org",
+    "ehgt.org",
+    "s.exhentai.org",
+]
+adult = true

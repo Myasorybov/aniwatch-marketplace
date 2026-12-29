@@ -1,0 +1,56 @@
+schema_version = 1
+id = "starry-night"
+name = "Starry Night"
+author = "AniWatch"
+version = "1.0.0"
+description = "Тёмная космическая тема с звёздным небом и синим стеклом"
+tags = ["тема", "тёмная", "фон", "космос"]
+icon = "star"
+icon_color = "#7ca8ff"
+official = true
+min_app_version = "0.5.0"
+base = "dark"
+
+[palette]
+canvas = "#0c1018"
+surface = "#121826c8"
+surface_alt = "#1c2538dc"
+raised = "#182032dc"
+ink = "#eef3ff"
+ink_secondary = "#c4d1ea"
+muted = "#8e9eb8"
+border = "#8ab4ff38"
+divider = "#8ab4ff20"
+accent = "#7ca8ff"
+accent_ink = "#c2d8ff"
+glass_top = "#1f2b4466"
+glass_bottom = "#0d122055"
+glass_specular = "#cfe0ff70"
+
+[glass]
+glass_tint = 0.45
+adaptive = true
+
+[glass.regular]
+blur = 9.5
+refraction = 18.0
+dispersion = 0.15
+tint = "#141d3054"
+
+[glass.thick]
+blur = 15.0
+saturation = 1.5
+tint = "#10172868"
+
+[glass.clear]
+tint = "#7ca8ff20"
+
+[geometry]
+radius = 14.0
+radius_lg = 20.0
+
+[background]
+file = "background.jpg"
+fit = "cover"
+opacity = 0.94
+overlay = "#070b1448"

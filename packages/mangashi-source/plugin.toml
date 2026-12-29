@@ -1,0 +1,19 @@
+schema_version = 1
+id = "mangashi-source"
+name = "MangaShi (RU)"
+author = "AniWatch"
+version = "1.0.0"
+kind = "manga-source"
+description = "Русский каталог манги, манхвы и маньхуа (Keiyoushi RU / Mihon)"
+tags = ["манга", "манхва", "ru", "каталог"]
+icon = "flame"
+icon_color = "#7c5cff"
+official = true
+min_app_version = "0.5.0"
+api_version = 1
+
+[permissions]
+network_hosts = [
+    "mangashi.org",
+]
+adult = false

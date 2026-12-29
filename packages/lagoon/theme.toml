@@ -1,0 +1,19 @@
+schema_version = 1
+id = "lagoon"
+name = "Lagoon"
+author = "AniWatch"
+version = "1.0.0"
+description = "Глубокая AMOLED-тема с бирюзовым стеклом"
+tags = ["тема", "amoled", "бирюза"]
+icon = "cloud-moon"
+icon_color = "#00b89c"
+official = true
+min_app_version = "0.5.0"
+base = "amoled"
+[palette]
+accent = "#008879"
+accent_ink = "#79f5db"
+surface = "#061815"
+surface_alt = "#10332f"
+[glass.clear]
+tint = "#1dffd420"
